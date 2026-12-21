@@ -32,7 +32,7 @@ home(h){
  T('#services h2',h.svcTitle);T('#services .sec-h p',h.svcSub);
  $('.svc-grid').innerHTML=h.cards.map(x=>`<article class="svc"><div class="ico">${icon(x.icon)}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join('');
  T('#work h2',h.workTitle);T('#work .sec-h p',h.workSub);T('#work .more a',h.workBtn);
- $('.work-grid').innerHTML=h.work.map(w=>`<figure class="work"><img src="${img(w.img)}" alt="${esc(w.title)}" loading="lazy"><figcaption>${esc(w.title)}<small>${esc(w.label)}</small></figcaption></figure>`).join('');
+ $('.work-grid').innerHTML=h.work.map(w=>`<figure class="work" tabindex="0" role="button" style="cursor:pointer" data-video="${esc(w.video||'')}" data-img="${img(w.img)}" data-title="${esc(w.title)}" data-label="${esc(w.label)}" data-desc="${esc(w.desc||'')}" aria-label="Play ${esc(w.title)}"><img src="${img(w.img)}" alt="${esc(w.title)}" loading="lazy">${w.video?'<span class="play"></span>':''}<figcaption>${esc(w.title)}<small>${esc(w.label)}</small></figcaption></figure>`).join('');
  T('#testimonials h2',h.testiTitle);
  $('.t-track').innerHTML=h.testimonials.map(t=>`<article class="t-card"><div class="stars">★★★★★</div><blockquote>${esc(t.quote)}</blockquote><div class="who"><div class="av">${esc(initials(t.name))}</div><div><b>${esc(t.name)}</b><small>${esc(t.role)}</small></div></div></article>`).join('');
  T('.brands h2',h.brandsTitle);

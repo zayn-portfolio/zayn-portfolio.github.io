@@ -1,4 +1,4 @@
-{
+﻿{
     "theme":  "charcoal-orange",
     "site":  {
                  "brand":  "Zayn",
@@ -72,34 +72,46 @@
                  "workBtn":  "Explore All AI Commercials",
                  "work":  [
                               {
-                                  "title":  "Baccarat Rouge 540 Gold Foil Reveal",
+                                  "title":  "Baccarat Rouge 540 Gold Foil",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_01.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_01.jpg",
+                                  "video":  "uploads/professional/comm_01.mp4",
+                                  "desc":  "Luxury fragrance reveal with sweeping gold foil motion and studio lighting."
                               },
                               {
                                   "title":  "Givenchy L\u0027Interdit Satin Unboxing",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_03.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_03.jpg",
+                                  "video":  "uploads/professional/comm_03.mp4",
+                                  "desc":  "Elegant satin ribbon unboxing commercial with luxury fragrance framing."
                               },
                               {
                                   "title":  "Gisou Honey Honeycomb Reveal",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_06.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_06.jpg",
+                                  "video":  "uploads/professional/comm_06.mp4",
+                                  "desc":  "Golden honeycomb curtain reveal crafted for luxury beauty storytelling."
                               },
                               {
-                                  "title":  "Ice Melting Product Reveal",
+                                  "title":  "Ice Melting Fragrance Reveal",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_07.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_07.jpg",
+                                  "video":  "uploads/professional/comm_07.mp4",
+                                  "desc":  "Dramatic ice-melt transformation commercial revealing a botanical scent bottle."
                               },
                               {
-                                  "title":  "Oxblood Beauty Brushstroke Reveal",
+                                  "title":  "Oxblood Perfume Brushstroke",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_15.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_15.jpg",
+                                  "video":  "uploads/professional/comm_15.mp4",
+                                  "desc":  "Bold burgundy brushstroke transition revealing luxury fragrance packaging."
                               },
                               {
-                                  "title":  "Multi-Shot Serum AI Commercial",
+                                  "title":  "Multi-Shot Serum Dropper Ad",
                                   "label":  "AI Commercial Ad",
-                                  "img":  "uploads/thumbs/thumb_comm_29.jpg"
+                                  "img":  "uploads/thumbs/thumb_comm_29.jpg",
+                                  "video":  "uploads/professional/comm_29.mp4",
+                                  "desc":  "39-cut AI skincare commercial transforming product stills into studio motion."
                               }
                           ],
                  "testiTitle":  "What clients say",
