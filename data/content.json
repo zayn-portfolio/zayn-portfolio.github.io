@@ -4,8 +4,8 @@
                  "brand":  "Zayn",
                  "footer":  "AI commercial ad specialist creating studio-grade product commercials that sell.",
                  "copyright":  "Zayn",
-                 "profile":  "",
-                 "profileAlt":  "",
+                 "profile":  "uploads/profile-zayn.jpg",
+                 "profileAlt":  "Portrait of Zayn",
                  "hireBtn":  "Order an AI Ad"
              },
     "info":  {
@@ -946,17 +946,17 @@
               },
     "services":  {
                      "metaTitle":  "Services | Zayn",
-                     "metaDesc":  "Cinema-grade AI Commercial Video Ads starting at $30 by Zayn.",
+                     "metaDesc":  "Cinema-grade AI Commercial Video Ads by Zayn.",
                      "title":  "AI Commercial Ad Service",
-                     "sub":  "Studio-grade AI commercial video ads built to showcase your product, build trust, and drive conversions—with clear, upfront pricing.",
+                     "sub":  "Studio-grade AI commercial video ads built to showcase your product, build trust, and drive conversions.",
                      "items":  [
                                    {
                                        "icon":  "cube",
                                        "title":  "AI Commercial Video Ad",
                                        "text":  "Cinema-grade AI commercial video ads with studio-level product visuals, motion graphics, sound design, and conversion-focused editing.",
-                                       "from":  "Starting at",
-                                       "price":  "$30",
-                                       "unit":  "per video",
+                                       "from":  "",
+                                       "price":  "",
+                                       "unit":  "",
                                        "btn":  "Order Now"
                                    }
                                ],

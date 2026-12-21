@@ -56,7 +56,7 @@ about(a){
 },
 services(s){
  T('.p-head h1',s.title);T('.p-head .sec-h p',s.sub);
- $('.sv-grid').innerHTML=s.items.map(x=>`<article class="sv"><div class="ico">${icon(x.icon)}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p><div class="sv-foot"><div class="price"><small>${esc(x.from)}</small><b>${esc(x.price)}</b><span>${esc(x.unit)}</span></div><a class="btn sm" href="contact.html">${esc(x.btn)}</a></div></article>`).join('');
+ $('.sv-grid').innerHTML=s.items.map(x=>`<article class="sv"><div class="ico">${icon(x.icon)}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p><div class="sv-foot">${x.price?`<div class="price"><small>${esc(x.from)}</small><b>${esc(x.price)}</b><span>${esc(x.unit)}</span></div>`:''}<a class="btn sm" href="contact.html">${esc(x.btn)}</a></div></article>`).join('');
  cta(s.cta);
 },
 contact(c,d){
