@@ -2,11 +2,11 @@
     "theme": "charcoal-orange",
     "site": {
         "brand": "Zayn",
-        "footer": "Video editor and graphic designer creating UGC ads and product ads that sell.",
-        "copyright": "Zayn Sajju",
+        "footer": "AI commercial ad specialist creating studio-grade product commercials that sell.",
+        "copyright": "Zayn",
         "profile": "",
         "profileAlt": "",
-        "hireBtn": "Hire me"
+        "hireBtn": "Order an AI Ad"
     },
     "info": {
         "email": "workbykawsar@gmail.com",
@@ -22,14 +22,14 @@
         }
     },
     "home": {
-        "metaTitle": "Zayn | Video Editor & Graphic Designer",
-        "metaDesc": "Zayn creates UGC ads and product ads that make products sell. 250+ projects, 40+ clients, 9.4 average rating.",
-        "role": "UGC ads creator and video editor ",
+        "metaTitle": "Zayn | AI Commercial Video Ads That Sell",
+        "metaDesc": "Zayn creates cinema-grade AI commercial video ads that make products sell. 250+ projects, 40+ clients, 9.4 average rating.",
+        "role": "AI Commercial Ad Specialist",
         "title": "Zayn",
-        "tagline": "Designs and videos that make products sell.",
-        "sub": "I make UGC ads and polished product ads for brands that want more clicks, more trust and more orders.",
-        "btn1": "View My Work",
-        "btn2": "Start a project",
+        "tagline": "AI Commercial Ads that make products sell.",
+        "sub": "I craft cinema-grade AI commercial video ads for brands that want more clicks, stronger trust, and more orders—without expensive studio shoots.",
+        "btn1": "Watch AI Commercials",
+        "btn2": "Order an AI Ad",
         "ratingNum": "9.4",
         "ratingLabel": "client rating",
         "stats": [
@@ -58,22 +58,22 @@
                 "label": "Average client rating"
             }
         ],
-        "svcTitle": "What I can make for your brand",
-        "svcSub": "Ads built to stop the scroll and turn viewers into buyers.",
+        "svcTitle": "What I make for your brand",
+        "svcSub": "AI commercial ads engineered to stop the scroll and turn viewers into buyers.",
         "cards": [
             {
                 "icon": "cube",
-                "title": "Product ads",
-                "text": "Clean, high-end visuals that show your product at its best."
+                "title": "AI Commercial Ads",
+                "text": "Cinema-grade AI product commercials with studio lighting, motion graphics, and sound design—built to convert."
             }
         ],
-        "workTitle": "Featured work",
-        "workSub": "A few recent ads made for brands like yours.",
-        "workBtn": "View Full Portfolio",
+        "workTitle": "Featured AI Commercials",
+        "workSub": "Recent AI commercial ads crafted to showcase products at their best.",
+        "workBtn": "Explore All AI Commercials",
         "work": [
             {
                 "title": "Cinematic Product Commercial",
-                "label": "AI Professional Ad",
+                "label": "AI Commercial Ad",
                 "img": "uploads/thumbs/thumb_pro_1_1080p_1.jpg"
             },
             {
@@ -83,7 +83,7 @@
             },
             {
                 "title": "Premium Brand Launch",
-                "label": "AI Professional Ad",
+                "label": "AI Commercial Ad",
                 "img": "uploads/thumbs/thumb_pro_2_1080p.jpg"
             },
             {
@@ -93,7 +93,7 @@
             },
             {
                 "title": "Luxury Event Showcase",
-                "label": "AI Professional Ad",
+                "label": "AI Commercial Ad",
                 "img": "uploads/thumbs/thumb_pro_9.jpg"
             },
             {
@@ -105,17 +105,17 @@
         "testiTitle": "What clients say",
         "testimonials": [
             {
-                "quote": "Zayn turned our raw footage into UGC ads that outperformed everything we had run before. Our cost per purchase dropped within two weeks.",
+                "quote": "Zayn turned our product into AI commercial ads that outperformed everything we had run before. Our cost per purchase dropped within two weeks.",
                 "name": "Sarah Mitchell",
                 "role": "Founder, Lumora Skin"
             },
             {
-                "quote": "Fast, professional and great with feedback. He delivered a full set of product ads in four days and every one was ready to launch.",
+                "quote": "Fast, professional and great with feedback. He delivered a full set of AI commercial ads in four days and every one was ready to launch.",
                 "name": "Daniel Kim",
                 "role": "Marketing Lead, Voltrix"
             },
             {
-                "quote": "He understands what makes people buy. The edits looked premium and our engagement on social doubled after the new videos went live.",
+                "quote": "He understands what makes people buy. The AI commercials looked like a full studio shoot and our engagement doubled right after launch.",
                 "name": "Priya Raman",
                 "role": "Brand Manager, Aurelle Beauty"
             }
@@ -123,30 +123,30 @@
         "brandsTitle": "Brands I have worked with",
         "brands": "Lumora Skin, Voltrix, NorthPeak, Kaizen Fit, Aurelle Beauty, Brewhaus, PulseWear, Zenith Tech",
         "cta": {
-            "title": "Ready to make your product sell?",
-            "text": "Tell me about your brand and your goals. I will reply within 24 hours with ideas and a quote.",
-            "btn": "Contact me"
+            "title": "Ready to launch your next AI Commercial Ad?",
+            "text": "Tell me about your product and campaign goals. I will reply within 24 hours with a custom concept and quote.",
+            "btn": "Get Your AI Commercial"
         }
     },
     "portfolio": {
-        "metaTitle": "Portfolio | Zayn Sajju",
-        "metaDesc": "Amazon listing images, AI UGC ads and product video ads by Zayn Sajju.",
-        "title": "My work",
-        "sub": "Amazon listing images, AI UGC ads and product video ads made to help brands sell. Pick a category, then click any project to see it larger.",
+        "metaTitle": "AI Commercial Portfolio | Zayn",
+        "metaDesc": "Cinema-grade AI commercial video ads, AI UGC ads, and product creatives by Zayn.",
+        "title": "AI Commercial Work",
+        "sub": "High-converting AI commercial ads crafted to make products look like a million-dollar shoot. Click any ad to watch in full.",
         "tabs": {
             "ugc": "AI UGC Ads",
-            "video": "AI Professional Ads",
+            "video": "AI Commercial Ads",
             "amazon": "Product Image Ads"
         },
         "labels": {
             "ugc": "AI UGC Ad",
-            "video": "AI Professional Ad",
+            "video": "AI Commercial Ad",
             "amazon": "Image Ad"
         },
         "cta": {
-            "title": "Want results like these for your brand?",
-            "text": "Send me a quick message about your product and I will reply within 24 hours.",
-            "btn": "Contact me"
+            "title": "Want an AI Commercial Ad like these for your brand?",
+            "text": "Send me your product link or brief and I will reply within 24 hours with a concept and quote.",
+            "btn": "Order an AI Commercial"
         },
         "projects": [
             {
@@ -566,112 +566,112 @@
         ]
     },
     "about": {
-        "metaTitle": "About | Zayn Sajju",
-        "metaDesc": "The story of Zayn Sajju: a graphic designer turned video editor who makes UGC ads, AI UGC ads and product video ads that convert.",
-        "role": "Video editor and graphic designer",
-        "title": "Hi, I'm Zayn Sajju",
+        "metaTitle": "About | Zayn",
+        "metaDesc": "The story of Zayn: an AI commercial ad specialist creating studio-grade product commercials that convert.",
+        "role": "AI Commercial Ad Specialist",
+        "title": "Hi, I'm Zayn",
         "paras": [
-            "I started in 2021 with basic graphic design, learning the fundamentals of layout, color and typography. Over time I moved into Amazon listing images, then into video editing.",
-            "Today my main focus is creating UGC ads, AI UGC ads and professional product video ads for brands and online sellers.",
-            "What makes me different is that I combine graphic design with video editing. Every ad I make looks polished and is built to convert, not just to look good."
+            "I started in 2021 with graphic design, mastering layout, lighting, color, and visual storytelling before moving into commercial video editing.",
+            "Today my core focus is producing cinema-grade AI commercial video ads that give e-commerce brands studio-level visuals without expensive production crews.",
+            "What makes my commercials perform is the combination of ad psychology, sharp editing, and AI production—every frame is built to stop the scroll and drive sales."
         ],
         "pills": [
-            "Graphic design",
-            "Video editing",
-            "Ads that convert"
+            "AI Production",
+            "Commercial Direction",
+            "Ads That Convert"
         ],
         "missionTitle": "My mission",
-        "mission": "To help brands and sellers turn their products into scroll-stopping visuals and ads that earn attention, build trust and drive more sales.",
+        "mission": "To help brands turn ordinary product photos into cinema-grade AI commercial ads that earn attention, build instant trust, and scale sales.",
         "journeyTitle": "My journey so far",
-        "journeySub": "From basic layouts to 250+ projects.",
+        "journeySub": "From visual design to 250+ commercial ad projects.",
         "journey": [
             {
                 "year": "2021",
-                "title": "Started basic graphic design",
-                "text": "Learned the fundamentals of layout, color and typography."
+                "title": "Started with commercial graphic design",
+                "text": "Mastered layout, lighting, color grading, and conversion-focused typography."
             },
             {
                 "year": "",
-                "title": "First paid client for Amazon listing images",
-                "text": "Turned my design skills into real work for online sellers."
+                "title": "Moved into e-commerce product visuals",
+                "text": "Helped online brands showcase products with high-converting ad creatives."
             },
             {
                 "year": "",
-                "title": "Crossed 100 completed designs",
-                "text": "Built the speed and the eye for what makes a product sell."
+                "title": "Crossed 100 completed brand projects",
+                "text": "Built speed and a sharp instinct for what makes shoppers stop and buy."
             },
             {
                 "year": "",
-                "title": "Started creating video ads and UGC ads",
-                "text": "Added video editing to my design skills."
+                "title": "Specialized in video & AI commercial ads",
+                "text": "Combined AI video generation with commercial editing and sound design."
             },
             {
                 "year": "",
                 "title": "Reached 250+ projects and 40+ clients",
-                "text": "Now focused on UGC, AI UGC and product video ads."
+                "text": "Now focused on helping brands scale with cinema-grade AI commercial ads."
             }
         ],
         "skillsTitle": "Core skills",
-        "skillsSub": "The tools I use every day to make ads that work.",
+        "skillsSub": "What goes into every AI commercial ad I produce.",
         "skills": [
             {
-                "name": "Amazon Listing Design",
-                "pct": 95
+                "name": "AI Commercial Video Ads",
+                "pct": 96
             },
             {
-                "name": "Video Editing",
-                "pct": 92
+                "name": "Product Visuals & Lighting",
+                "pct": 94
+            },
+            {
+                "name": "Video Editing & Sound Design",
+                "pct": 93
             },
             {
                 "name": "AI UGC Ad Creation",
                 "pct": 90
             },
             {
-                "name": "Product Video Ads",
-                "pct": 93
-            },
-            {
-                "name": "Graphic Design and Branding",
-                "pct": 94
+                "name": "Brand & Ad Creative Design",
+                "pct": 92
             }
         ],
         "cta": {
-            "title": "Let's make your product stand out",
-            "text": "Tell me about your brand and what you want to sell. I will reply within 24 hours.",
-            "btn": "Contact me"
+            "title": "Let's create your next AI Commercial Ad",
+            "text": "Tell me about your product and campaign goals. I will reply within 24 hours.",
+            "btn": "Order an AI Ad"
         }
     },
     "services": {
         "metaTitle": "Services | Zayn",
-        "metaDesc": "Product video ads from $30 by Zayn.",
-        "title": "Services",
-        "sub": "Clear services with clear starting prices. Pick the one that fits your product, or contact me to mix and match.",
+        "metaDesc": "Cinema-grade AI Commercial Video Ads starting at $30 by Zayn.",
+        "title": "AI Commercial Ad Service",
+        "sub": "Studio-grade AI commercial video ads built to showcase your product, build trust, and drive conversions—with clear, upfront pricing.",
         "items": [
             {
                 "icon": "cube",
-                "title": "Product Video Ad",
-                "text": "Polished product video ads with motion graphics, sound design, and cinematic editing.",
+                "title": "AI Commercial Video Ad",
+                "text": "Cinema-grade AI commercial video ads with studio-level product visuals, motion graphics, sound design, and conversion-focused editing.",
                 "from": "Starting at",
                 "price": "$30",
                 "unit": "per video",
-                "btn": "Get started"
+                "btn": "Order Now"
             }
         ],
         "cta": {
-            "title": "Not sure which service you need?",
-            "text": "Tell me about your product and I will suggest the best fit and send you a quote within 24 hours.",
-            "btn": "Contact me"
+            "title": "Ready to turn your product into a commercial?",
+            "text": "Send me your product link or brief and I will send you a custom concept and quote within 24 hours.",
+            "btn": "Get Your AI Commercial"
         }
     },
     "contactPage": {
-        "metaTitle": "Contact | Zayn Sajju",
-        "metaDesc": "Contact Zayn Sajju for Amazon listing images, UGC ads and product video ad projects.",
-        "title": "Let's talk about your project",
-        "sub": "Send me a message and I will reply within 24 hours.",
+        "metaTitle": "Contact | Zayn",
+        "metaDesc": "Contact Zayn to order cinema-grade AI commercial video ads for your brand.",
+        "title": "Order your AI Commercial Ad",
+        "sub": "Send me your product details and I will reply within 24 hours with a concept and quote.",
         "emailTitle": "Email me",
-        "emailNote": "The fastest way to reach me.",
+        "emailNote": "The fastest way to start your ad.",
         "waTitle": "WhatsApp",
         "onlineTitle": "Find me online",
-        "formIntro": "Have a project in mind? Reach out for Amazon listing images, UGC ads or product video ad projects."
+        "formIntro": "Have a product you want to turn into a high-converting AI commercial ad? Reach out below with your product link or brief."
     }
 }
