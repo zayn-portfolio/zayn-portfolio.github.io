@@ -1,677 +1,938 @@
-{
-    "theme": "charcoal-orange",
-    "site": {
-        "brand": "Zayn",
-        "footer": "AI commercial ad specialist creating studio-grade product commercials that sell.",
-        "copyright": "Zayn",
-        "profile": "",
-        "profileAlt": "",
-        "hireBtn": "Order an AI Ad"
-    },
-    "info": {
-        "email": "workbykawsar@gmail.com",
-        "whatsapp": "",
-        "socials": {
-            "instagram": "https://www.instagram.com/",
-            "youtube": "https://www.youtube.com/",
-            "linkedin": "https://www.linkedin.com/",
-            "behance": "https://www.behance.net/",
-            "fiverr": "https://www.fiverr.com/",
-            "facebook": "",
-            "tiktok": ""
-        }
-    },
-    "home": {
-        "metaTitle": "Zayn | AI Commercial Video Ads That Sell",
-        "metaDesc": "Zayn creates cinema-grade AI commercial video ads that make products sell. 250+ projects, 40+ clients, 9.4 average rating.",
-        "role": "AI Commercial Ad Specialist",
-        "title": "Zayn",
-        "tagline": "AI Commercial Ads that make products sell.",
-        "sub": "I craft cinema-grade AI commercial video ads for brands that want more clicks, stronger trust, and more orders—without expensive studio shoots.",
-        "btn1": "Watch AI Commercials",
-        "btn2": "Order an AI Ad",
-        "ratingNum": "9.4",
-        "ratingLabel": "client rating",
-        "stats": [
-            {
-                "to": "250",
-                "suf": "+",
-                "dec": "0",
-                "label": "Projects completed"
-            },
-            {
-                "to": "40",
-                "suf": "+",
-                "dec": "0",
-                "label": "Happy clients"
-            },
-            {
-                "to": "4",
-                "suf": "",
-                "dec": "0",
-                "label": "Years of experience"
-            },
-            {
-                "to": "9.4",
-                "suf": "",
-                "dec": "1",
-                "label": "Average client rating"
-            }
-        ],
-        "svcTitle": "What I make for your brand",
-        "svcSub": "AI commercial ads engineered to stop the scroll and turn viewers into buyers.",
-        "cards": [
-            {
-                "icon": "cube",
-                "title": "AI Commercial Ads",
-                "text": "Cinema-grade AI product commercials with studio lighting, motion graphics, and sound design—built to convert."
-            }
-        ],
-        "workTitle": "Featured AI Commercials",
-        "workSub": "Recent AI commercial ads crafted to showcase products at their best.",
-        "workBtn": "Explore All AI Commercials",
-        "work": [
-            {
-                "title": "Cinematic Product Commercial",
-                "label": "AI Commercial Ad",
-                "img": "uploads/thumbs/thumb_pro_1_1080p_1.jpg"
-            },
-            {
-                "title": "AI UGC Creator Showcase",
-                "label": "AI UGC Ad",
-                "img": "uploads/thumbs/thumb_ugc_1_720p_1.jpg"
-            },
-            {
-                "title": "Premium Brand Launch",
-                "label": "AI Commercial Ad",
-                "img": "uploads/thumbs/thumb_pro_2_1080p.jpg"
-            },
-            {
-                "title": "TikTok & Reels UGC Promo",
-                "label": "AI UGC Ad",
-                "img": "uploads/thumbs/thumb_ugc_4_2dde8c008d39dfc44683e6c65904a02a_720w.jpg"
-            },
-            {
-                "title": "Luxury Event Showcase",
-                "label": "AI Commercial Ad",
-                "img": "uploads/thumbs/thumb_pro_9.jpg"
-            },
-            {
-                "title": "Aesthetic Beauty UGC",
-                "label": "AI UGC Ad",
-                "img": "uploads/thumbs/thumb_ugc_10_aramarastudio_pindown_io_1793452275.jpg"
-            }
-        ],
-        "testiTitle": "What clients say",
-        "testimonials": [
-            {
-                "quote": "Zayn turned our product into AI commercial ads that outperformed everything we had run before. Our cost per purchase dropped within two weeks.",
-                "name": "Sarah Mitchell",
-                "role": "Founder, Lumora Skin"
-            },
-            {
-                "quote": "Fast, professional and great with feedback. He delivered a full set of AI commercial ads in four days and every one was ready to launch.",
-                "name": "Daniel Kim",
-                "role": "Marketing Lead, Voltrix"
-            },
-            {
-                "quote": "He understands what makes people buy. The AI commercials looked like a full studio shoot and our engagement doubled right after launch.",
-                "name": "Priya Raman",
-                "role": "Brand Manager, Aurelle Beauty"
-            }
-        ],
-        "brandsTitle": "Brands I have worked with",
-        "brands": "Lumora Skin, Voltrix, NorthPeak, Kaizen Fit, Aurelle Beauty, Brewhaus, PulseWear, Zenith Tech",
-        "cta": {
-            "title": "Ready to launch your next AI Commercial Ad?",
-            "text": "Tell me about your product and campaign goals. I will reply within 24 hours with a custom concept and quote.",
-            "btn": "Get Your AI Commercial"
-        }
-    },
-    "portfolio": {
-        "metaTitle": "AI Commercial Portfolio | Zayn",
-        "metaDesc": "Cinema-grade AI commercial video ads, AI UGC ads, and product creatives by Zayn.",
-        "title": "AI Commercial Work",
-        "sub": "High-converting AI commercial ads crafted to make products look like a million-dollar shoot. Click any ad to watch in full.",
-        "tabs": {
-            "ugc": "AI UGC Ads",
-            "video": "AI Commercial Ads",
-            "amazon": "Product Image Ads"
-        },
-        "labels": {
-            "ugc": "AI UGC Ad",
-            "video": "AI Commercial Ad",
-            "amazon": "Image Ad"
-        },
-        "cta": {
-            "title": "Want an AI Commercial Ad like these for your brand?",
-            "text": "Send me your product link or brief and I will reply within 24 hours with a concept and quote.",
-            "btn": "Order an AI Commercial"
-        },
-        "projects": [
-            {
-                "id": "u1",
-                "cat": "ugc",
-                "title": "AI UGC Product Showcase",
-                "desc": "Authentic creator-style review and product demonstration designed to convert.",
-                "long": "Authentic creator-style review and product demonstration designed to convert. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_1_720p_1.jpg",
-                "video": "uploads/ugc/ugc_1_720p_1.mp4"
-            },
-            {
-                "id": "u2",
-                "cat": "ugc",
-                "title": "AI UGC Testimonial Reel",
-                "desc": "High-converting UGC video testimonial optimized for social media feeds.",
-                "long": "High-converting UGC video testimonial optimized for social media feeds. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_2_720p_3.jpg",
-                "video": "uploads/ugc/ugc_2_720p_3.mp4"
-            },
-            {
-                "id": "u3",
-                "cat": "ugc",
-                "title": "AI UGC Lifestyle Promo",
-                "desc": "Scroll-stopping lifestyle ad crafted with realistic AI creator avatars.",
-                "long": "Scroll-stopping lifestyle ad crafted with realistic AI creator avatars. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_3_720p_4.jpg",
-                "video": "uploads/ugc/ugc_3_720p_4.mp4"
-            },
-            {
-                "id": "u5",
-                "cat": "ugc",
-                "title": "AI UGC Customer Story",
-                "desc": "Authentic customer experience and real reaction video driving social proof.",
-                "long": "Authentic customer experience and real reaction video driving social proof. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_5_6a18a4af523fe5c62cf76bb5ac9db6b3_720w.jpg",
-                "video": "uploads/ugc/ugc_5_6a18a4af523fe5c62cf76bb5ac9db6b3_720w.mp4"
-            },
-            {
-                "id": "u6",
-                "cat": "ugc",
-                "title": "Creative Party Decor UGC Ad",
-                "desc": "Aesthetic DIY decor ideas and festive styling reel.",
-                "long": "Aesthetic DIY decor ideas and festive styling reel. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_6.jpg",
-                "video": "uploads/ugc/ugc_6.mp4"
-            },
-            {
-                "id": "u7",
-                "cat": "ugc",
-                "title": "Modern Event & Decor Reel",
-                "desc": "Engaging viral party decor showcase with trend-focused pacing.",
-                "long": "Engaging viral party decor showcase with trend-focused pacing. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_7.jpg",
-                "video": "uploads/ugc/ugc_7.mp4"
-            },
-            {
-                "id": "u8",
-                "cat": "ugc",
-                "title": "Celebration Styling Promo",
-                "desc": "Trending party celebration and styling showcase for modern brands.",
-                "long": "Trending party celebration and styling showcase for modern brands. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_8.jpg",
-                "video": "uploads/ugc/ugc_8.mp4"
-            },
-            {
-                "id": "u9",
-                "cat": "ugc",
-                "title": "Dynamic Brand Creator Creative",
-                "desc": "Fast-paced creator review with vibrant music, transitions, and text overlays.",
-                "long": "Fast-paced creator review with vibrant music, transitions, and text overlays. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_9_HnVideoEditor_2026_11_02_220116778.jpg",
-                "video": "uploads/ugc/ugc_9_HnVideoEditor_2026_11_02_220116778.mp4"
-            },
-            {
-                "id": "u10",
-                "cat": "ugc",
-                "title": "Aesthetic Beauty & Lifestyle UGC",
-                "desc": "Soft aesthetic UGC ad built for high conversion and brand trust.",
-                "long": "Soft aesthetic UGC ad built for high conversion and brand trust. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
-                "img": "uploads/thumbs/thumb_ugc_10_aramarastudio_pindown_io_1793452275.jpg",
-                "video": "uploads/ugc/ugc_10_aramarastudio_pindown_io_1793452275.mp4"
-            },
-            {
-                "id": "v1",
-                "cat": "ugc",
-                "title": "Cinematic 1080p Product Spot",
-                "desc": "High-definition product commercial with premium studio motion.",
-                "long": "High-definition product commercial with premium studio motion. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_1_1080p_1.jpg",
-                "video": "uploads/professional/pro_1_1080p_1.mp4"
-            },
-            {
-                "id": "v2",
-                "cat": "video",
-                "title": "Premium Brand Launch Commercial",
-                "desc": "Polished lighting, cinematic angles, and crisp visual storytelling.",
-                "long": "Polished lighting, cinematic angles, and crisp visual storytelling. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_2_1080p.jpg",
-                "video": "uploads/professional/pro_2_1080p.mp4"
-            },
-            {
-                "id": "v3",
-                "cat": "ugc",
-                "title": "Sleek Product Feature Reel",
-                "desc": "Sharp cuts and dynamic camera angles highlighting key product features.",
-                "long": "Sharp cuts and dynamic camera angles highlighting key product features. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_3_720p.jpg",
-                "video": "uploads/professional/pro_3_720p.mp4"
-            },
-            {
-                "id": "v4",
-                "cat": "video",
-                "title": "Modern Motion Brand Ad",
-                "desc": "High-impact visual effects, sound design, and clean product framing.",
-                "long": "High-impact visual effects, sound design, and clean product framing. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_4_750cc0457ec4b8144e27ce3a94360f43_540w.jpg",
-                "video": "uploads/professional/pro_4_750cc0457ec4b8144e27ce3a94360f43_540w.mp4"
-            },
-            {
-                "id": "v5",
-                "cat": "video",
-                "title": "Luxe Kids Craft & Decor Ad",
-                "desc": "Dreamy, high-end styling ideas commercial with luxury aesthetic.",
-                "long": "Dreamy, high-end styling ideas commercial with luxury aesthetic. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_5.jpg",
-                "video": "uploads/professional/pro_5.mp4"
-            },
-            {
-                "id": "v6",
-                "cat": "video",
-                "title": "Bridal Styling & Beauty Spot",
-                "desc": "Polished hair aesthetics commercial with elegant details.",
-                "long": "Polished hair aesthetics commercial with elegant details. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_6.jpg",
-                "video": "uploads/professional/pro_6.mp4"
-            },
-            {
-                "id": "v7",
-                "cat": "video",
-                "title": "Modern DIY Gift Inspiration",
-                "desc": "Balancing beauty and everyday function in a compelling visual narrative.",
-                "long": "Balancing beauty and everyday function in a compelling visual narrative. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_7.jpg",
-                "video": "uploads/professional/pro_7.mp4"
-            },
-            {
-                "id": "v8",
-                "cat": "video",
-                "title": "Aesthetic Bridal Decor Spot",
-                "desc": "Luxury decor presentation designed to captivate and convert viewers.",
-                "long": "Luxury decor presentation designed to captivate and convert viewers. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_8.jpg",
-                "video": "uploads/professional/pro_8.mp4"
-            },
-            {
-                "id": "v9",
-                "cat": "video",
-                "title": "Luxury Event Showcase Commercial",
-                "desc": "High-end aesthetic celebration promo with cinematic color grade.",
-                "long": "High-end aesthetic celebration promo with cinematic color grade. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_9.jpg",
-                "video": "uploads/professional/pro_9.mp4"
-            },
-            {
-                "id": "v10",
-                "cat": "video",
-                "title": "High-Energy Commercial Promo",
-                "desc": "Vibrant motion, punchy transitions, and commercial-grade color timing.",
-                "long": "Vibrant motion, punchy transitions, and commercial-grade color timing. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_10_HnVideoEditor_2026_11_02_220005910.jpg",
-                "video": "uploads/professional/pro_10_HnVideoEditor_2026_11_02_220005910.mp4"
-            },
-            {
-                "id": "v11",
-                "cat": "video",
-                "title": "Creative Digital Product Spot",
-                "desc": "3D feel, animated graphics, and dynamic motion for modern digital brands.",
-                "long": "3D feel, animated graphics, and dynamic motion for modern digital brands. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_11_Pixariyo_pindown_io_1793452691.jpg",
-                "video": "uploads/professional/pro_11_Pixariyo_pindown_io_1793452691.mp4"
-            },
-            {
-                "id": "v12",
-                "cat": "video",
-                "title": "Studio Grade Brand Commercial",
-                "desc": "Minimalist product elegance with crisp visuals and high production value.",
-                "long": "Minimalist product elegance with crisp visuals and high production value. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_12_adnovastudio_pindown_io_1793452543.jpg",
-                "video": "uploads/professional/pro_12_adnovastudio_pindown_io_1793452543.mp4"
-            },
-            {
-                "id": "v13",
-                "cat": "video",
-                "title": "E-Commerce Highlight Video",
-                "desc": "Direct-response video ad engineered for maximum CTR and ROAS.",
-                "long": "Direct-response video ad engineered for maximum CTR and ROAS. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_13_aynuryh_pindown_io_1793452596.jpg",
-                "video": "uploads/professional/pro_13_aynuryh_pindown_io_1793452596.mp4"
-            },
-            {
-                "id": "v14",
-                "cat": "video",
-                "title": "Cinematic Motion Ad",
-                "desc": "Immersive atmosphere, sound design, and visual polish for premium brands.",
-                "long": "Immersive atmosphere, sound design, and visual polish for premium brands. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_14_kaijento_pindown_io_1793452582.jpg",
-                "video": "uploads/professional/pro_14_kaijento_pindown_io_1793452582.mp4"
-            },
-            {
-                "id": "v15",
-                "cat": "video",
-                "title": "Flagship Product Showcase",
-                "desc": "Comprehensive visual tour showcasing craftsmanship and build quality.",
-                "long": "Comprehensive visual tour showcasing craftsmanship and build quality. Created with custom sound design, cinematic color grading, and commercial polish.",
-                "img": "uploads/thumbs/thumb_pro_15_y0479437_pindown_io_1793452622.jpg",
-                "video": "uploads/professional/pro_15_y0479437_pindown_io_1793452622.mp4"
-            },
-            {
-                "id": "img_1",
-                "cat": "amazon",
-                "title": "Nike Athletic Footwear Ad",
-                "desc": "High-energy sportswear ad creative designed for social campaigns.",
-                "long": "High-energy sportswear ad creative designed for social campaigns. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_1.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_2",
-                "cat": "amazon",
-                "title": "NIVEA Classic Care Poster",
-                "desc": "Minimalist, trust-building skincare brand advertisement.",
-                "long": "Minimalist, trust-building skincare brand advertisement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_2.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_3",
-                "cat": "amazon",
-                "title": "Luxe Botanical Serum Ad",
-                "desc": "High-end aesthetic product visual for premium cosmetics.",
-                "long": "High-end aesthetic product visual for premium cosmetics. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_3.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_4",
-                "cat": "amazon",
-                "title": "Olipop Sparkling Tonic Ad",
-                "desc": "Vibrant and playful direct-response beverage social ad.",
-                "long": "Vibrant and playful direct-response beverage social ad. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_4.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_5",
-                "cat": "amazon",
-                "title": "Lakmé Cleanse+ Face Wash",
-                "desc": "Crisp, refreshing commercial poster with vibrant splash effects.",
-                "long": "Crisp, refreshing commercial poster with vibrant splash effects. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_5.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_6",
-                "cat": "amazon",
-                "title": "Garnier Ultra Dolce Haircare",
-                "desc": "Warm natural aesthetics showcasing organic ingredients.",
-                "long": "Warm natural aesthetics showcasing organic ingredients. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_6.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_7",
-                "cat": "amazon",
-                "title": "Wepink Hair Radiance Poster",
-                "desc": "Bold beauty marketing poster tailored for Instagram feeds.",
-                "long": "Bold beauty marketing poster tailored for Instagram feeds. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_7.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_8",
-                "cat": "amazon",
-                "title": "Lavender Body Butter Creative",
-                "desc": "Gentle, organic hydration visual design with soft palette.",
-                "long": "Gentle, organic hydration visual design with soft palette. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_8.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_9",
-                "cat": "amazon",
-                "title": "T97 Cold Brew Coffee Spot",
-                "desc": "Studio beverage photography & typography layout.",
-                "long": "Studio beverage photography & typography layout. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_9.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_10",
-                "cat": "amazon",
-                "title": "Roasted Almonds Snack Creative",
-                "desc": "Appetite-driven food packaging & promo creative.",
-                "long": "Appetite-driven food packaging & promo creative. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_10.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_11",
-                "cat": "amazon",
-                "title": "Skin White Professional Care",
-                "desc": "Clean, dermatological look and feel for beauty branding.",
-                "long": "Clean, dermatological look and feel for beauty branding. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_11.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_12",
-                "cat": "amazon",
-                "title": "Velvet Floral Perfume Visual",
-                "desc": "Moody cinematic lighting and floral accents for luxury scent.",
-                "long": "Moody cinematic lighting and floral accents for luxury scent. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_12.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_13",
-                "cat": "amazon",
-                "title": "Splash Art Liquid Concept Ad",
-                "desc": "High-speed liquid simulation visual for refreshing products.",
-                "long": "High-speed liquid simulation visual for refreshing products. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_13.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_14",
-                "cat": "amazon",
-                "title": "Pure Citrus Refreshment Poster",
-                "desc": "Bold graphic design with contrasting fruit splash colors.",
-                "long": "Bold graphic design with contrasting fruit splash colors. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_14.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_15",
-                "cat": "amazon",
-                "title": "Urban Fashion & Lifestyle Ad",
-                "desc": "Modern streetwear and fashion accessory social poster.",
-                "long": "Modern streetwear and fashion accessory social poster. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_15.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_16",
-                "cat": "amazon",
-                "title": "Minimalist Tech Product Ad",
-                "desc": "Sleek 3D background with focused spotlight product placement.",
-                "long": "Sleek 3D background with focused spotlight product placement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_16.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_17",
-                "cat": "amazon",
-                "title": "Brand Growth Campaign Creative",
-                "desc": "Attention-grabbing social visual optimized for engagement.",
-                "long": "Attention-grabbing social visual optimized for engagement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_17.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_18",
-                "cat": "amazon",
-                "title": "Modern Creative Agency Graphic",
-                "desc": "Sophisticated layout blending geometric forms and typography.",
-                "long": "Sophisticated layout blending geometric forms and typography. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_18.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_19",
-                "cat": "amazon",
-                "title": "AI Enhanced Futuristic Visual",
-                "desc": "Cutting-edge digital concept poster for modern campaigns.",
-                "long": "Cutting-edge digital concept poster for modern campaigns. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_19.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_20",
-                "cat": "amazon",
-                "title": "Men's Active Charcoal Shampoo",
-                "desc": "Bold dark-mode grooming ad for male lifestyle brands.",
-                "long": "Bold dark-mode grooming ad for male lifestyle brands. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_20.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_21",
-                "cat": "amazon",
-                "title": "Gentle Hydration Face Cream",
-                "desc": "Pure, clinical aesthetic showcasing moisture protection.",
-                "long": "Pure, clinical aesthetic showcasing moisture protection. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_21.jpg",
-                "video": ""
-            },
-            {
-                "id": "img_22",
-                "cat": "amazon",
-                "title": "Pure Citrus Energy Boost",
-                "desc": "Vibrant citrus burst creative for wellness and energy drinks.",
-                "long": "Vibrant citrus burst creative for wellness and energy drinks. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
-                "img": "uploads/images/img_ad_22.jpg",
-                "video": ""
-            }
-        ]
-    },
-    "about": {
-        "metaTitle": "About | Zayn",
-        "metaDesc": "The story of Zayn: an AI commercial ad specialist creating studio-grade product commercials that convert.",
-        "role": "AI Commercial Ad Specialist",
-        "title": "Hi, I'm Zayn",
-        "paras": [
-            "I started in 2021 with graphic design, mastering layout, lighting, color, and visual storytelling before moving into commercial video editing.",
-            "Today my core focus is producing cinema-grade AI commercial video ads that give e-commerce brands studio-level visuals without expensive production crews.",
-            "What makes my commercials perform is the combination of ad psychology, sharp editing, and AI production—every frame is built to stop the scroll and drive sales."
-        ],
-        "pills": [
-            "AI Production",
-            "Commercial Direction",
-            "Ads That Convert"
-        ],
-        "missionTitle": "My mission",
-        "mission": "To help brands turn ordinary product photos into cinema-grade AI commercial ads that earn attention, build instant trust, and scale sales.",
-        "journeyTitle": "My journey so far",
-        "journeySub": "From visual design to 250+ commercial ad projects.",
-        "journey": [
-            {
-                "year": "2021",
-                "title": "Started with commercial graphic design",
-                "text": "Mastered layout, lighting, color grading, and conversion-focused typography."
-            },
-            {
-                "year": "",
-                "title": "Moved into e-commerce product visuals",
-                "text": "Helped online brands showcase products with high-converting ad creatives."
-            },
-            {
-                "year": "",
-                "title": "Crossed 100 completed brand projects",
-                "text": "Built speed and a sharp instinct for what makes shoppers stop and buy."
-            },
-            {
-                "year": "",
-                "title": "Specialized in video & AI commercial ads",
-                "text": "Combined AI video generation with commercial editing and sound design."
-            },
-            {
-                "year": "",
-                "title": "Reached 250+ projects and 40+ clients",
-                "text": "Now focused on helping brands scale with cinema-grade AI commercial ads."
-            }
-        ],
-        "skillsTitle": "Core skills",
-        "skillsSub": "What goes into every AI commercial ad I produce.",
-        "skills": [
-            {
-                "name": "AI Commercial Video Ads",
-                "pct": 96
-            },
-            {
-                "name": "Product Visuals & Lighting",
-                "pct": 94
-            },
-            {
-                "name": "Video Editing & Sound Design",
-                "pct": 93
-            },
-            {
-                "name": "AI UGC Ad Creation",
-                "pct": 90
-            },
-            {
-                "name": "Brand & Ad Creative Design",
-                "pct": 92
-            }
-        ],
-        "cta": {
-            "title": "Let's create your next AI Commercial Ad",
-            "text": "Tell me about your product and campaign goals. I will reply within 24 hours.",
-            "btn": "Order an AI Ad"
-        }
-    },
-    "services": {
-        "metaTitle": "Services | Zayn",
-        "metaDesc": "Cinema-grade AI Commercial Video Ads starting at $30 by Zayn.",
-        "title": "AI Commercial Ad Service",
-        "sub": "Studio-grade AI commercial video ads built to showcase your product, build trust, and drive conversions—with clear, upfront pricing.",
-        "items": [
-            {
-                "icon": "cube",
-                "title": "AI Commercial Video Ad",
-                "text": "Cinema-grade AI commercial video ads with studio-level product visuals, motion graphics, sound design, and conversion-focused editing.",
-                "from": "Starting at",
-                "price": "$30",
-                "unit": "per video",
-                "btn": "Order Now"
-            }
-        ],
-        "cta": {
-            "title": "Ready to turn your product into a commercial?",
-            "text": "Send me your product link or brief and I will send you a custom concept and quote within 24 hours.",
-            "btn": "Get Your AI Commercial"
-        }
-    },
-    "contactPage": {
-        "metaTitle": "Contact | Zayn",
-        "metaDesc": "Contact Zayn to order cinema-grade AI commercial video ads for your brand.",
-        "title": "Order your AI Commercial Ad",
-        "sub": "Send me your product details and I will reply within 24 hours with a concept and quote.",
-        "emailTitle": "Email me",
-        "emailNote": "The fastest way to start your ad.",
-        "waTitle": "WhatsApp",
-        "onlineTitle": "Find me online",
-        "formIntro": "Have a product you want to turn into a high-converting AI commercial ad? Reach out below with your product link or brief."
-    }
+﻿{
+    "theme":  "charcoal-orange",
+    "site":  {
+                 "brand":  "Zayn",
+                 "footer":  "AI commercial ad specialist creating studio-grade product commercials that sell.",
+                 "copyright":  "Zayn",
+                 "profile":  "",
+                 "profileAlt":  "",
+                 "hireBtn":  "Order an AI Ad"
+             },
+    "info":  {
+                 "email":  "workbykawsar@gmail.com",
+                 "whatsapp":  "",
+                 "socials":  {
+                                 "instagram":  "https://www.instagram.com/",
+                                 "youtube":  "https://www.youtube.com/",
+                                 "linkedin":  "https://www.linkedin.com/",
+                                 "behance":  "https://www.behance.net/",
+                                 "fiverr":  "https://www.fiverr.com/",
+                                 "facebook":  "",
+                                 "tiktok":  ""
+                             }
+             },
+    "home":  {
+                 "metaTitle":  "Zayn | AI Commercial Video Ads That Sell",
+                 "metaDesc":  "Zayn creates cinema-grade AI commercial video ads that make products sell. 250+ projects, 40+ clients, 9.4 average rating.",
+                 "role":  "AI Commercial Ad Specialist",
+                 "title":  "Zayn",
+                 "tagline":  "AI Commercial Ads that make products sell.",
+                 "sub":  "I craft cinema-grade AI commercial video ads for brands that want more clicks, stronger trust, and more orders—without expensive studio shoots.",
+                 "btn1":  "Watch AI Commercials",
+                 "btn2":  "Order an AI Ad",
+                 "ratingNum":  "9.4",
+                 "ratingLabel":  "client rating",
+                 "stats":  [
+                               {
+                                   "to":  "250",
+                                   "suf":  "+",
+                                   "dec":  "0",
+                                   "label":  "Projects completed"
+                               },
+                               {
+                                   "to":  "40",
+                                   "suf":  "+",
+                                   "dec":  "0",
+                                   "label":  "Happy clients"
+                               },
+                               {
+                                   "to":  "4",
+                                   "suf":  "",
+                                   "dec":  "0",
+                                   "label":  "Years of experience"
+                               },
+                               {
+                                   "to":  "9.4",
+                                   "suf":  "",
+                                   "dec":  "1",
+                                   "label":  "Average client rating"
+                               }
+                           ],
+                 "svcTitle":  "What I make for your brand",
+                 "svcSub":  "AI commercial ads engineered to stop the scroll and turn viewers into buyers.",
+                 "cards":  [
+                               {
+                                   "icon":  "cube",
+                                   "title":  "AI Commercial Ads",
+                                   "text":  "Cinema-grade AI product commercials with studio lighting, motion graphics, and sound design—built to convert."
+                               }
+                           ],
+                 "workTitle":  "Featured AI Commercials",
+                 "workSub":  "Recent AI commercial ads crafted to showcase products at their best.",
+                 "workBtn":  "Explore All AI Commercials",
+                 "work":  [
+                              {
+                                  "title":  "Baccarat Rouge 540 Gold Foil Reveal",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_01.jpg"
+                              },
+                              {
+                                  "title":  "Givenchy L\u0027Interdit Satin Unboxing",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_03.jpg"
+                              },
+                              {
+                                  "title":  "Gisou Honey Honeycomb Reveal",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_06.jpg"
+                              },
+                              {
+                                  "title":  "Ice Melting Product Reveal",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_07.jpg"
+                              },
+                              {
+                                  "title":  "Oxblood Beauty Brushstroke Reveal",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_15.jpg"
+                              },
+                              {
+                                  "title":  "Multi-Shot Serum AI Commercial",
+                                  "label":  "AI Commercial Ad",
+                                  "img":  "uploads/thumbs/thumb_comm_29.jpg"
+                              }
+                          ],
+                 "testiTitle":  "What clients say",
+                 "testimonials":  [
+                                      {
+                                          "quote":  "Zayn turned our product into AI commercial ads that outperformed everything we had run before. Our cost per purchase dropped within two weeks.",
+                                          "name":  "Sarah Mitchell",
+                                          "role":  "Founder, Lumora Skin"
+                                      },
+                                      {
+                                          "quote":  "Fast, professional and great with feedback. He delivered a full set of AI commercial ads in four days and every one was ready to launch.",
+                                          "name":  "Daniel Kim",
+                                          "role":  "Marketing Lead, Voltrix"
+                                      },
+                                      {
+                                          "quote":  "He understands what makes people buy. The AI commercials looked like a full studio shoot and our engagement doubled right after launch.",
+                                          "name":  "Priya Raman",
+                                          "role":  "Brand Manager, Aurelle Beauty"
+                                      }
+                                  ],
+                 "brandsTitle":  "Brands I have worked with",
+                 "brands":  "Lumora Skin, Voltrix, NorthPeak, Kaizen Fit, Aurelle Beauty, Brewhaus, PulseWear, Zenith Tech",
+                 "cta":  {
+                             "title":  "Ready to launch your next AI Commercial Ad?",
+                             "text":  "Tell me about your product and campaign goals. I will reply within 24 hours with a custom concept and quote.",
+                             "btn":  "Get Your AI Commercial"
+                         }
+             },
+    "portfolio":  {
+                      "metaTitle":  "AI Commercial Portfolio | Zayn",
+                      "metaDesc":  "Cinema-grade AI commercial video ads, AI UGC ads, and product creatives by Zayn.",
+                      "title":  "AI Commercial Work",
+                      "sub":  "High-converting AI commercial ads crafted to make products look like a million-dollar shoot. Click any ad to watch in full.",
+                      "tabs":  {
+                                   "ugc":  "AI UGC Ads",
+                                   "video":  "AI Commercial Ads",
+                                   "amazon":  "Product Image Ads"
+                               },
+                      "labels":  {
+                                     "ugc":  "AI UGC Ad",
+                                     "video":  "AI Commercial Ad",
+                                     "amazon":  "Image Ad"
+                                 },
+                      "cta":  {
+                                  "title":  "Want an AI Commercial Ad like these for your brand?",
+                                  "text":  "Send me your product link or brief and I will reply within 24 hours with a concept and quote.",
+                                  "btn":  "Order an AI Commercial"
+                              },
+                      "projects":  [
+                                       {
+                                           "id":  "c1",
+                                           "cat":  "video",
+                                           "title":  "Baccarat Rouge 540 Gold Foil Reveal",
+                                           "desc":  "Luxury fragrance reveal with sweeping gold foil motion and studio lighting.",
+                                           "long":  "Luxury fragrance reveal with sweeping gold foil motion and studio lighting. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_01.jpg",
+                                           "video":  "uploads/professional/comm_01.mp4"
+                                       },
+                                       {
+                                           "id":  "c2",
+                                           "cat":  "video",
+                                           "title":  "Cinematic AI Brand Commercial",
+                                           "desc":  "Studio-grade AI product commercial built for high-converting paid social.",
+                                           "long":  "Studio-grade AI product commercial built for high-converting paid social. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_02.jpg",
+                                           "video":  "uploads/professional/comm_02.mp4"
+                                       },
+                                       {
+                                           "id":  "c3",
+                                           "cat":  "video",
+                                           "title":  "Givenchy L\u0027Interdit Satin Unboxing",
+                                           "desc":  "Elegant satin ribbon unboxing commercial with luxury fragrance framing.",
+                                           "long":  "Elegant satin ribbon unboxing commercial with luxury fragrance framing. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_03.jpg",
+                                           "video":  "uploads/professional/comm_03.mp4"
+                                       },
+                                       {
+                                           "id":  "c4",
+                                           "cat":  "video",
+                                           "title":  "Crafted AI Product Commercial",
+                                           "desc":  "Polished AI commercial spot highlighting texture, lighting, and brand mood.",
+                                           "long":  "Polished AI commercial spot highlighting texture, lighting, and brand mood. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_04.jpg",
+                                           "video":  "uploads/professional/comm_04.mp4"
+                                       },
+                                       {
+                                           "id":  "c5",
+                                           "cat":  "video",
+                                           "title":  "Frame-by-Frame AI Brand Film",
+                                           "desc":  "Dynamic commercial pacing with sharp cuts and cinema-grade product shots.",
+                                           "long":  "Dynamic commercial pacing with sharp cuts and cinema-grade product shots. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_05.jpg",
+                                           "video":  "uploads/professional/comm_05.mp4"
+                                       },
+                                       {
+                                           "id":  "c6",
+                                           "cat":  "video",
+                                           "title":  "Gisou Honey Honeycomb Reveal",
+                                           "desc":  "Golden honeycomb curtain reveal crafted for luxury beauty storytelling.",
+                                           "long":  "Golden honeycomb curtain reveal crafted for luxury beauty storytelling. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_06.jpg",
+                                           "video":  "uploads/professional/comm_06.mp4"
+                                       },
+                                       {
+                                           "id":  "c7",
+                                           "cat":  "video",
+                                           "title":  "Ice Melting Product Reveal",
+                                           "desc":  "Dramatic ice-melt transformation commercial with macro product detail.",
+                                           "long":  "Dramatic ice-melt transformation commercial with macro product detail. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_07.jpg",
+                                           "video":  "uploads/professional/comm_07.mp4"
+                                       },
+                                       {
+                                           "id":  "c8",
+                                           "cat":  "video",
+                                           "title":  "Studio Product Commercial Spot",
+                                           "desc":  "High-retention AI commercial designed to stop the scroll and drive orders.",
+                                           "long":  "High-retention AI commercial designed to stop the scroll and drive orders. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_08.jpg",
+                                           "video":  "uploads/professional/comm_08.mp4"
+                                       },
+                                       {
+                                           "id":  "c9",
+                                           "cat":  "video",
+                                           "title":  "Concept-Driven AI Brand Ad",
+                                           "desc":  "Story-first AI commercial ad engineered for engagement and conversions.",
+                                           "long":  "Story-first AI commercial ad engineered for engagement and conversions. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_09.jpg",
+                                           "video":  "uploads/professional/comm_09.mp4"
+                                       },
+                                       {
+                                           "id":  "c10",
+                                           "cat":  "video",
+                                           "title":  "Creative AI Product Showcase",
+                                           "desc":  "Modern commercial visuals blending studio lighting and smooth camera motion.",
+                                           "long":  "Modern commercial visuals blending studio lighting and smooth camera motion. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_10.jpg",
+                                           "video":  "uploads/professional/comm_10.mp4"
+                                       },
+                                       {
+                                           "id":  "c11",
+                                           "cat":  "video",
+                                           "title":  "Luxury Product Motion Commercial",
+                                           "desc":  "Sleek commercial ad with atmospheric lighting and crisp product focus.",
+                                           "long":  "Sleek commercial ad with atmospheric lighting and crisp product focus. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_11.jpg",
+                                           "video":  "uploads/professional/comm_11.mp4"
+                                       },
+                                       {
+                                           "id":  "c12",
+                                           "cat":  "video",
+                                           "title":  "High-Impact AI Brand Spot",
+                                           "desc":  "Conversion-focused AI commercial tailored for Reels, TikTok, and Meta Ads.",
+                                           "long":  "Conversion-focused AI commercial tailored for Reels, TikTok, and Meta Ads. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_12.jpg",
+                                           "video":  "uploads/professional/comm_12.mp4"
+                                       },
+                                       {
+                                           "id":  "c13",
+                                           "cat":  "video",
+                                           "title":  "Cinematic AI Product Film",
+                                           "desc":  "Cinema-grade AI commercial with dramatic pacing and rich color grading.",
+                                           "long":  "Cinema-grade AI commercial with dramatic pacing and rich color grading. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_13.jpg",
+                                           "video":  "uploads/professional/comm_13.mp4"
+                                       },
+                                       {
+                                           "id":  "c14",
+                                           "cat":  "video",
+                                           "title":  "Studio-Style Product Commercial",
+                                           "desc":  "Clean, high-contrast commercial showcase built for e-commerce brands.",
+                                           "long":  "Clean, high-contrast commercial showcase built for e-commerce brands. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_14.jpg",
+                                           "video":  "uploads/professional/comm_14.mp4"
+                                       },
+                                       {
+                                           "id":  "c15",
+                                           "cat":  "video",
+                                           "title":  "Oxblood Beauty Brushstroke Reveal",
+                                           "desc":  "Bold burgundy brushstroke transition revealing luxury beauty packaging.",
+                                           "long":  "Bold burgundy brushstroke transition revealing luxury beauty packaging. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_15.jpg",
+                                           "video":  "uploads/professional/comm_15.mp4"
+                                       },
+                                       {
+                                           "id":  "c16",
+                                           "cat":  "video",
+                                           "title":  "Luxury Scent \u0026 Packaging Commercial",
+                                           "desc":  "High-end commercial spot with tactile visuals and smooth transitions.",
+                                           "long":  "High-end commercial spot with tactile visuals and smooth transitions. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_16.jpg",
+                                           "video":  "uploads/professional/comm_16.mp4"
+                                       },
+                                       {
+                                           "id":  "c17",
+                                           "cat":  "video",
+                                           "title":  "Modern E-Commerce AI Commercial",
+                                           "desc":  "Scroll-stopping AI product ad crafted for performance marketing.",
+                                           "long":  "Scroll-stopping AI product ad crafted for performance marketing. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_17.jpg",
+                                           "video":  "uploads/professional/comm_17.mp4"
+                                       },
+                                       {
+                                           "id":  "c18",
+                                           "cat":  "video",
+                                           "title":  "Sleek Product Launch Commercial",
+                                           "desc":  "Launch-ready AI commercial video with dynamic angles and studio polish.",
+                                           "long":  "Launch-ready AI commercial video with dynamic angles and studio polish. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_18.jpg",
+                                           "video":  "uploads/professional/comm_18.mp4"
+                                       },
+                                       {
+                                           "id":  "c19",
+                                           "cat":  "video",
+                                           "title":  "Aesthetic Brand Story Commercial",
+                                           "desc":  "Mood-driven AI commercial ad built to elevate brand perception.",
+                                           "long":  "Mood-driven AI commercial ad built to elevate brand perception. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_19.jpg",
+                                           "video":  "uploads/professional/comm_19.mp4"
+                                       },
+                                       {
+                                           "id":  "c20",
+                                           "cat":  "video",
+                                           "title":  "Premium Product Reveal Spot",
+                                           "desc":  "Dramatic reveal sequence with commercial sound design and pacing.",
+                                           "long":  "Dramatic reveal sequence with commercial sound design and pacing. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_20.jpg",
+                                           "video":  "uploads/professional/comm_20.mp4"
+                                       },
+                                       {
+                                           "id":  "c21",
+                                           "cat":  "video",
+                                           "title":  "Studio Lighting AI Commercial",
+                                           "desc":  "Crisp studio-lit AI product ad designed for maximum click-through rate.",
+                                           "long":  "Crisp studio-lit AI product ad designed for maximum click-through rate. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_21.jpg",
+                                           "video":  "uploads/professional/comm_21.mp4"
+                                       },
+                                       {
+                                           "id":  "c22",
+                                           "cat":  "video",
+                                           "title":  "Dynamic Motion Brand Commercial",
+                                           "desc":  "Fast-paced commercial edit highlighting product form and finish.",
+                                           "long":  "Fast-paced commercial edit highlighting product form and finish. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_22.jpg",
+                                           "video":  "uploads/professional/comm_22.mp4"
+                                       },
+                                       {
+                                           "id":  "c23",
+                                           "cat":  "video",
+                                           "title":  "Luxury Lifestyle AI Commercial",
+                                           "desc":  "Aspirational AI commercial spot crafted for modern consumer brands.",
+                                           "long":  "Aspirational AI commercial spot crafted for modern consumer brands. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_23.jpg",
+                                           "video":  "uploads/professional/comm_23.mp4"
+                                       },
+                                       {
+                                           "id":  "c24",
+                                           "cat":  "video",
+                                           "title":  "Hero Product Commercial Ad",
+                                           "desc":  "Focused hero-shot commercial engineered for paid social campaigns.",
+                                           "long":  "Focused hero-shot commercial engineered for paid social campaigns. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_24.jpg",
+                                           "video":  "uploads/professional/comm_24.mp4"
+                                       },
+                                       {
+                                           "id":  "c25",
+                                           "cat":  "video",
+                                           "title":  "Cinema-Grade AI Product Spot",
+                                           "desc":  "High-contrast product commercial with seamless AI motion transitions.",
+                                           "long":  "High-contrast product commercial with seamless AI motion transitions. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_25.jpg",
+                                           "video":  "uploads/professional/comm_25.mp4"
+                                       },
+                                       {
+                                           "id":  "c26",
+                                           "cat":  "video",
+                                           "title":  "Editorial Beauty \u0026 Brand Commercial",
+                                           "desc":  "Editorial-style AI commercial blending elegance with conversion hooks.",
+                                           "long":  "Editorial-style AI commercial blending elegance with conversion hooks. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_26.jpg",
+                                           "video":  "uploads/professional/comm_26.mp4"
+                                       },
+                                       {
+                                           "id":  "c27",
+                                           "cat":  "video",
+                                           "title":  "Visual Storytelling AI Commercial",
+                                           "desc":  "Narrative-led AI commercial video designed to captivate buyers.",
+                                           "long":  "Narrative-led AI commercial video designed to captivate buyers. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_27.jpg",
+                                           "video":  "uploads/professional/comm_27.mp4"
+                                       },
+                                       {
+                                           "id":  "c28",
+                                           "cat":  "video",
+                                           "title":  "Minimalist Product Commercial",
+                                           "desc":  "Clean, modern AI commercial spot with refined lighting and motion.",
+                                           "long":  "Clean, modern AI commercial spot with refined lighting and motion. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_28.jpg",
+                                           "video":  "uploads/professional/comm_28.mp4"
+                                       },
+                                       {
+                                           "id":  "c29",
+                                           "cat":  "video",
+                                           "title":  "Multi-Shot Serum AI Commercial",
+                                           "desc":  "39-cut AI skincare commercial transforming product stills into studio motion.",
+                                           "long":  "39-cut AI skincare commercial transforming product stills into studio motion. Produced with cinema-grade AI visuals, custom sound design, and conversion-focused commercial pacing.",
+                                           "img":  "uploads/thumbs/thumb_comm_29.jpg",
+                                           "video":  "uploads/professional/comm_29.mp4"
+                                       },
+                                       {
+                                           "id":  "u1",
+                                           "cat":  "ugc",
+                                           "title":  "AI UGC Product Showcase",
+                                           "desc":  "Authentic creator-style review and product demonstration designed to convert.",
+                                           "long":  "Authentic creator-style review and product demonstration designed to convert. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_1_720p_1.jpg",
+                                           "video":  "uploads/ugc/ugc_1_720p_1.mp4"
+                                       },
+                                       {
+                                           "id":  "u2",
+                                           "cat":  "ugc",
+                                           "title":  "AI UGC Testimonial Reel",
+                                           "desc":  "High-converting UGC video testimonial optimized for social media feeds.",
+                                           "long":  "High-converting UGC video testimonial optimized for social media feeds. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_2_720p_3.jpg",
+                                           "video":  "uploads/ugc/ugc_2_720p_3.mp4"
+                                       },
+                                       {
+                                           "id":  "u3",
+                                           "cat":  "ugc",
+                                           "title":  "AI UGC Lifestyle Promo",
+                                           "desc":  "Scroll-stopping lifestyle ad crafted with realistic AI creator avatars.",
+                                           "long":  "Scroll-stopping lifestyle ad crafted with realistic AI creator avatars. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_3_720p_4.jpg",
+                                           "video":  "uploads/ugc/ugc_3_720p_4.mp4"
+                                       },
+                                       {
+                                           "id":  "u5",
+                                           "cat":  "ugc",
+                                           "title":  "AI UGC Customer Story",
+                                           "desc":  "Authentic customer experience and real reaction video driving social proof.",
+                                           "long":  "Authentic customer experience and real reaction video driving social proof. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_5_6a18a4af523fe5c62cf76bb5ac9db6b3_720w.jpg",
+                                           "video":  "uploads/ugc/ugc_5_6a18a4af523fe5c62cf76bb5ac9db6b3_720w.mp4"
+                                       },
+                                       {
+                                           "id":  "u6",
+                                           "cat":  "ugc",
+                                           "title":  "Creative Party Decor UGC Ad",
+                                           "desc":  "Aesthetic DIY decor ideas and festive styling reel.",
+                                           "long":  "Aesthetic DIY decor ideas and festive styling reel. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_6.jpg",
+                                           "video":  "uploads/ugc/ugc_6.mp4"
+                                       },
+                                       {
+                                           "id":  "u7",
+                                           "cat":  "ugc",
+                                           "title":  "Modern Event \u0026 Decor Reel",
+                                           "desc":  "Engaging viral party decor showcase with trend-focused pacing.",
+                                           "long":  "Engaging viral party decor showcase with trend-focused pacing. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_7.jpg",
+                                           "video":  "uploads/ugc/ugc_7.mp4"
+                                       },
+                                       {
+                                           "id":  "u8",
+                                           "cat":  "ugc",
+                                           "title":  "Celebration Styling Promo",
+                                           "desc":  "Trending party celebration and styling showcase for modern brands.",
+                                           "long":  "Trending party celebration and styling showcase for modern brands. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_8.jpg",
+                                           "video":  "uploads/ugc/ugc_8.mp4"
+                                       },
+                                       {
+                                           "id":  "u9",
+                                           "cat":  "ugc",
+                                           "title":  "Dynamic Brand Creator Creative",
+                                           "desc":  "Fast-paced creator review with vibrant music, transitions, and text overlays.",
+                                           "long":  "Fast-paced creator review with vibrant music, transitions, and text overlays. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_9_HnVideoEditor_2026_11_02_220116778.jpg",
+                                           "video":  "uploads/ugc/ugc_9_HnVideoEditor_2026_11_02_220116778.mp4"
+                                       },
+                                       {
+                                           "id":  "u10",
+                                           "cat":  "ugc",
+                                           "title":  "Aesthetic Beauty \u0026 Lifestyle UGC",
+                                           "desc":  "Soft aesthetic UGC ad built for high conversion and brand trust.",
+                                           "long":  "Soft aesthetic UGC ad built for high conversion and brand trust. Produced with attention to hook timing, visual retention, and conversion-focused call-to-actions.",
+                                           "img":  "uploads/thumbs/thumb_ugc_10_aramarastudio_pindown_io_1793452275.jpg",
+                                           "video":  "uploads/ugc/ugc_10_aramarastudio_pindown_io_1793452275.mp4"
+                                       },
+                                       {
+                                           "id":  "v1",
+                                           "cat":  "ugc",
+                                           "title":  "Cinematic 1080p Product Spot",
+                                           "desc":  "High-definition product commercial with premium studio motion.",
+                                           "long":  "High-definition product commercial with premium studio motion. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_1_1080p_1.jpg",
+                                           "video":  "uploads/professional/pro_1_1080p_1.mp4"
+                                       },
+                                       {
+                                           "id":  "v2",
+                                           "cat":  "video",
+                                           "title":  "Premium Brand Launch Commercial",
+                                           "desc":  "Polished lighting, cinematic angles, and crisp visual storytelling.",
+                                           "long":  "Polished lighting, cinematic angles, and crisp visual storytelling. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_2_1080p.jpg",
+                                           "video":  "uploads/professional/pro_2_1080p.mp4"
+                                       },
+                                       {
+                                           "id":  "v3",
+                                           "cat":  "ugc",
+                                           "title":  "Sleek Product Feature Reel",
+                                           "desc":  "Sharp cuts and dynamic camera angles highlighting key product features.",
+                                           "long":  "Sharp cuts and dynamic camera angles highlighting key product features. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_3_720p.jpg",
+                                           "video":  "uploads/professional/pro_3_720p.mp4"
+                                       },
+                                       {
+                                           "id":  "v4",
+                                           "cat":  "video",
+                                           "title":  "Modern Motion Brand Ad",
+                                           "desc":  "High-impact visual effects, sound design, and clean product framing.",
+                                           "long":  "High-impact visual effects, sound design, and clean product framing. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_4_750cc0457ec4b8144e27ce3a94360f43_540w.jpg",
+                                           "video":  "uploads/professional/pro_4_750cc0457ec4b8144e27ce3a94360f43_540w.mp4"
+                                       },
+                                       {
+                                           "id":  "v5",
+                                           "cat":  "video",
+                                           "title":  "Luxe Kids Craft \u0026 Decor Ad",
+                                           "desc":  "Dreamy, high-end styling ideas commercial with luxury aesthetic.",
+                                           "long":  "Dreamy, high-end styling ideas commercial with luxury aesthetic. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_5.jpg",
+                                           "video":  "uploads/professional/pro_5.mp4"
+                                       },
+                                       {
+                                           "id":  "v6",
+                                           "cat":  "video",
+                                           "title":  "Bridal Styling \u0026 Beauty Spot",
+                                           "desc":  "Polished hair aesthetics commercial with elegant details.",
+                                           "long":  "Polished hair aesthetics commercial with elegant details. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_6.jpg",
+                                           "video":  "uploads/professional/pro_6.mp4"
+                                       },
+                                       {
+                                           "id":  "v7",
+                                           "cat":  "video",
+                                           "title":  "Modern DIY Gift Inspiration",
+                                           "desc":  "Balancing beauty and everyday function in a compelling visual narrative.",
+                                           "long":  "Balancing beauty and everyday function in a compelling visual narrative. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_7.jpg",
+                                           "video":  "uploads/professional/pro_7.mp4"
+                                       },
+                                       {
+                                           "id":  "v8",
+                                           "cat":  "video",
+                                           "title":  "Aesthetic Bridal Decor Spot",
+                                           "desc":  "Luxury decor presentation designed to captivate and convert viewers.",
+                                           "long":  "Luxury decor presentation designed to captivate and convert viewers. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_8.jpg",
+                                           "video":  "uploads/professional/pro_8.mp4"
+                                       },
+                                       {
+                                           "id":  "v9",
+                                           "cat":  "video",
+                                           "title":  "Luxury Event Showcase Commercial",
+                                           "desc":  "High-end aesthetic celebration promo with cinematic color grade.",
+                                           "long":  "High-end aesthetic celebration promo with cinematic color grade. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_9.jpg",
+                                           "video":  "uploads/professional/pro_9.mp4"
+                                       },
+                                       {
+                                           "id":  "v10",
+                                           "cat":  "video",
+                                           "title":  "High-Energy Commercial Promo",
+                                           "desc":  "Vibrant motion, punchy transitions, and commercial-grade color timing.",
+                                           "long":  "Vibrant motion, punchy transitions, and commercial-grade color timing. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_10_HnVideoEditor_2026_11_02_220005910.jpg",
+                                           "video":  "uploads/professional/pro_10_HnVideoEditor_2026_11_02_220005910.mp4"
+                                       },
+                                       {
+                                           "id":  "v11",
+                                           "cat":  "video",
+                                           "title":  "Creative Digital Product Spot",
+                                           "desc":  "3D feel, animated graphics, and dynamic motion for modern digital brands.",
+                                           "long":  "3D feel, animated graphics, and dynamic motion for modern digital brands. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_11_Pixariyo_pindown_io_1793452691.jpg",
+                                           "video":  "uploads/professional/pro_11_Pixariyo_pindown_io_1793452691.mp4"
+                                       },
+                                       {
+                                           "id":  "v12",
+                                           "cat":  "video",
+                                           "title":  "Studio Grade Brand Commercial",
+                                           "desc":  "Minimalist product elegance with crisp visuals and high production value.",
+                                           "long":  "Minimalist product elegance with crisp visuals and high production value. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_12_adnovastudio_pindown_io_1793452543.jpg",
+                                           "video":  "uploads/professional/pro_12_adnovastudio_pindown_io_1793452543.mp4"
+                                       },
+                                       {
+                                           "id":  "v13",
+                                           "cat":  "video",
+                                           "title":  "E-Commerce Highlight Video",
+                                           "desc":  "Direct-response video ad engineered for maximum CTR and ROAS.",
+                                           "long":  "Direct-response video ad engineered for maximum CTR and ROAS. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_13_aynuryh_pindown_io_1793452596.jpg",
+                                           "video":  "uploads/professional/pro_13_aynuryh_pindown_io_1793452596.mp4"
+                                       },
+                                       {
+                                           "id":  "v14",
+                                           "cat":  "video",
+                                           "title":  "Cinematic Motion Ad",
+                                           "desc":  "Immersive atmosphere, sound design, and visual polish for premium brands.",
+                                           "long":  "Immersive atmosphere, sound design, and visual polish for premium brands. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_14_kaijento_pindown_io_1793452582.jpg",
+                                           "video":  "uploads/professional/pro_14_kaijento_pindown_io_1793452582.mp4"
+                                       },
+                                       {
+                                           "id":  "v15",
+                                           "cat":  "video",
+                                           "title":  "Flagship Product Showcase",
+                                           "desc":  "Comprehensive visual tour showcasing craftsmanship and build quality.",
+                                           "long":  "Comprehensive visual tour showcasing craftsmanship and build quality. Created with custom sound design, cinematic color grading, and commercial polish.",
+                                           "img":  "uploads/thumbs/thumb_pro_15_y0479437_pindown_io_1793452622.jpg",
+                                           "video":  "uploads/professional/pro_15_y0479437_pindown_io_1793452622.mp4"
+                                       },
+                                       {
+                                           "id":  "img_1",
+                                           "cat":  "amazon",
+                                           "title":  "Nike Athletic Footwear Ad",
+                                           "desc":  "High-energy sportswear ad creative designed for social campaigns.",
+                                           "long":  "High-energy sportswear ad creative designed for social campaigns. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_1.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_2",
+                                           "cat":  "amazon",
+                                           "title":  "NIVEA Classic Care Poster",
+                                           "desc":  "Minimalist, trust-building skincare brand advertisement.",
+                                           "long":  "Minimalist, trust-building skincare brand advertisement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_2.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_3",
+                                           "cat":  "amazon",
+                                           "title":  "Luxe Botanical Serum Ad",
+                                           "desc":  "High-end aesthetic product visual for premium cosmetics.",
+                                           "long":  "High-end aesthetic product visual for premium cosmetics. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_3.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_4",
+                                           "cat":  "amazon",
+                                           "title":  "Olipop Sparkling Tonic Ad",
+                                           "desc":  "Vibrant and playful direct-response beverage social ad.",
+                                           "long":  "Vibrant and playful direct-response beverage social ad. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_4.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_5",
+                                           "cat":  "amazon",
+                                           "title":  "Lakmé Cleanse+ Face Wash",
+                                           "desc":  "Crisp, refreshing commercial poster with vibrant splash effects.",
+                                           "long":  "Crisp, refreshing commercial poster with vibrant splash effects. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_5.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_6",
+                                           "cat":  "amazon",
+                                           "title":  "Garnier Ultra Dolce Haircare",
+                                           "desc":  "Warm natural aesthetics showcasing organic ingredients.",
+                                           "long":  "Warm natural aesthetics showcasing organic ingredients. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_6.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_7",
+                                           "cat":  "amazon",
+                                           "title":  "Wepink Hair Radiance Poster",
+                                           "desc":  "Bold beauty marketing poster tailored for Instagram feeds.",
+                                           "long":  "Bold beauty marketing poster tailored for Instagram feeds. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_7.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_8",
+                                           "cat":  "amazon",
+                                           "title":  "Lavender Body Butter Creative",
+                                           "desc":  "Gentle, organic hydration visual design with soft palette.",
+                                           "long":  "Gentle, organic hydration visual design with soft palette. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_8.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_9",
+                                           "cat":  "amazon",
+                                           "title":  "T97 Cold Brew Coffee Spot",
+                                           "desc":  "Studio beverage photography \u0026 typography layout.",
+                                           "long":  "Studio beverage photography \u0026 typography layout. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_9.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_10",
+                                           "cat":  "amazon",
+                                           "title":  "Roasted Almonds Snack Creative",
+                                           "desc":  "Appetite-driven food packaging \u0026 promo creative.",
+                                           "long":  "Appetite-driven food packaging \u0026 promo creative. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_10.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_11",
+                                           "cat":  "amazon",
+                                           "title":  "Skin White Professional Care",
+                                           "desc":  "Clean, dermatological look and feel for beauty branding.",
+                                           "long":  "Clean, dermatological look and feel for beauty branding. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_11.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_12",
+                                           "cat":  "amazon",
+                                           "title":  "Velvet Floral Perfume Visual",
+                                           "desc":  "Moody cinematic lighting and floral accents for luxury scent.",
+                                           "long":  "Moody cinematic lighting and floral accents for luxury scent. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_12.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_13",
+                                           "cat":  "amazon",
+                                           "title":  "Splash Art Liquid Concept Ad",
+                                           "desc":  "High-speed liquid simulation visual for refreshing products.",
+                                           "long":  "High-speed liquid simulation visual for refreshing products. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_13.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_14",
+                                           "cat":  "amazon",
+                                           "title":  "Pure Citrus Refreshment Poster",
+                                           "desc":  "Bold graphic design with contrasting fruit splash colors.",
+                                           "long":  "Bold graphic design with contrasting fruit splash colors. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_14.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_15",
+                                           "cat":  "amazon",
+                                           "title":  "Urban Fashion \u0026 Lifestyle Ad",
+                                           "desc":  "Modern streetwear and fashion accessory social poster.",
+                                           "long":  "Modern streetwear and fashion accessory social poster. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_15.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_16",
+                                           "cat":  "amazon",
+                                           "title":  "Minimalist Tech Product Ad",
+                                           "desc":  "Sleek 3D background with focused spotlight product placement.",
+                                           "long":  "Sleek 3D background with focused spotlight product placement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_16.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_17",
+                                           "cat":  "amazon",
+                                           "title":  "Brand Growth Campaign Creative",
+                                           "desc":  "Attention-grabbing social visual optimized for engagement.",
+                                           "long":  "Attention-grabbing social visual optimized for engagement. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_17.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_18",
+                                           "cat":  "amazon",
+                                           "title":  "Modern Creative Agency Graphic",
+                                           "desc":  "Sophisticated layout blending geometric forms and typography.",
+                                           "long":  "Sophisticated layout blending geometric forms and typography. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_18.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_19",
+                                           "cat":  "amazon",
+                                           "title":  "AI Enhanced Futuristic Visual",
+                                           "desc":  "Cutting-edge digital concept poster for modern campaigns.",
+                                           "long":  "Cutting-edge digital concept poster for modern campaigns. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_19.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_20",
+                                           "cat":  "amazon",
+                                           "title":  "Men\u0027s Active Charcoal Shampoo",
+                                           "desc":  "Bold dark-mode grooming ad for male lifestyle brands.",
+                                           "long":  "Bold dark-mode grooming ad for male lifestyle brands. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_20.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_21",
+                                           "cat":  "amazon",
+                                           "title":  "Gentle Hydration Face Cream",
+                                           "desc":  "Pure, clinical aesthetic showcasing moisture protection.",
+                                           "long":  "Pure, clinical aesthetic showcasing moisture protection. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_21.jpg",
+                                           "video":  ""
+                                       },
+                                       {
+                                           "id":  "img_22",
+                                           "cat":  "amazon",
+                                           "title":  "Pure Citrus Energy Boost",
+                                           "desc":  "Vibrant citrus burst creative for wellness and energy drinks.",
+                                           "long":  "Vibrant citrus burst creative for wellness and energy drinks. Designed with conversion psychology, clear typography, and brand-aligned color grading for high CTR and sales.",
+                                           "img":  "uploads/images/img_ad_22.jpg",
+                                           "video":  ""
+                                       }
+                                   ]
+                  },
+    "about":  {
+                  "metaTitle":  "About | Zayn",
+                  "metaDesc":  "The story of Zayn: an AI commercial ad specialist creating studio-grade product commercials that convert.",
+                  "role":  "AI Commercial Ad Specialist",
+                  "title":  "Hi, I\u0027m Zayn",
+                  "paras":  [
+                                "I started in 2021 with graphic design, mastering layout, lighting, color, and visual storytelling before moving into commercial video editing.",
+                                "Today my core focus is producing cinema-grade AI commercial video ads that give e-commerce brands studio-level visuals without expensive production crews.",
+                                "What makes my commercials perform is the combination of ad psychology, sharp editing, and AI production—every frame is built to stop the scroll and drive sales."
+                            ],
+                  "pills":  [
+                                "AI Production",
+                                "Commercial Direction",
+                                "Ads That Convert"
+                            ],
+                  "missionTitle":  "My mission",
+                  "mission":  "To help brands turn ordinary product photos into cinema-grade AI commercial ads that earn attention, build instant trust, and scale sales.",
+                  "journeyTitle":  "My journey so far",
+                  "journeySub":  "From visual design to 250+ commercial ad projects.",
+                  "journey":  [
+                                  {
+                                      "year":  "2021",
+                                      "title":  "Started with commercial graphic design",
+                                      "text":  "Mastered layout, lighting, color grading, and conversion-focused typography."
+                                  },
+                                  {
+                                      "year":  "",
+                                      "title":  "Moved into e-commerce product visuals",
+                                      "text":  "Helped online brands showcase products with high-converting ad creatives."
+                                  },
+                                  {
+                                      "year":  "",
+                                      "title":  "Crossed 100 completed brand projects",
+                                      "text":  "Built speed and a sharp instinct for what makes shoppers stop and buy."
+                                  },
+                                  {
+                                      "year":  "",
+                                      "title":  "Specialized in video \u0026 AI commercial ads",
+                                      "text":  "Combined AI video generation with commercial editing and sound design."
+                                  },
+                                  {
+                                      "year":  "",
+                                      "title":  "Reached 250+ projects and 40+ clients",
+                                      "text":  "Now focused on helping brands scale with cinema-grade AI commercial ads."
+                                  }
+                              ],
+                  "skillsTitle":  "Core skills",
+                  "skillsSub":  "What goes into every AI commercial ad I produce.",
+                  "skills":  [
+                                 {
+                                     "name":  "AI Commercial Video Ads",
+                                     "pct":  96
+                                 },
+                                 {
+                                     "name":  "Product Visuals \u0026 Lighting",
+                                     "pct":  94
+                                 },
+                                 {
+                                     "name":  "Video Editing \u0026 Sound Design",
+                                     "pct":  93
+                                 },
+                                 {
+                                     "name":  "AI UGC Ad Creation",
+                                     "pct":  90
+                                 },
+                                 {
+                                     "name":  "Brand \u0026 Ad Creative Design",
+                                     "pct":  92
+                                 }
+                             ],
+                  "cta":  {
+                              "title":  "Let\u0027s create your next AI Commercial Ad",
+                              "text":  "Tell me about your product and campaign goals. I will reply within 24 hours.",
+                              "btn":  "Order an AI Ad"
+                          }
+              },
+    "services":  {
+                     "metaTitle":  "Services | Zayn",
+                     "metaDesc":  "Cinema-grade AI Commercial Video Ads starting at $30 by Zayn.",
+                     "title":  "AI Commercial Ad Service",
+                     "sub":  "Studio-grade AI commercial video ads built to showcase your product, build trust, and drive conversions—with clear, upfront pricing.",
+                     "items":  [
+                                   {
+                                       "icon":  "cube",
+                                       "title":  "AI Commercial Video Ad",
+                                       "text":  "Cinema-grade AI commercial video ads with studio-level product visuals, motion graphics, sound design, and conversion-focused editing.",
+                                       "from":  "Starting at",
+                                       "price":  "$30",
+                                       "unit":  "per video",
+                                       "btn":  "Order Now"
+                                   }
+                               ],
+                     "cta":  {
+                                 "title":  "Ready to turn your product into a commercial?",
+                                 "text":  "Send me your product link or brief and I will send you a custom concept and quote within 24 hours.",
+                                 "btn":  "Get Your AI Commercial"
+                             }
+                 },
+    "contactPage":  {
+                        "metaTitle":  "Contact | Zayn",
+                        "metaDesc":  "Contact Zayn to order cinema-grade AI commercial video ads for your brand.",
+                        "title":  "Order your AI Commercial Ad",
+                        "sub":  "Send me your product details and I will reply within 24 hours with a concept and quote.",
+                        "emailTitle":  "Email me",
+                        "emailNote":  "The fastest way to start your ad.",
+                        "waTitle":  "WhatsApp",
+                        "onlineTitle":  "Find me online",
+                        "formIntro":  "Have a product you want to turn into a high-converting AI commercial ad? Reach out below with your product link or brief."
+                    }
 }
