@@ -23,41 +23,13 @@
              },
     "home":  {
                  "metaTitle":  "Zayn | AI Commercial Video Ads That Sell",
-                 "metaDesc":  "Zayn creates cinema-grade AI commercial video ads that make products sell. 250+ projects, 40+ clients, 9.4 average rating.",
+                 "metaDesc":  "Zayn creates cinema-grade AI commercial video ads that make products sell.",
                  "role":  "AI Commercial Ad Specialist",
                  "title":  "Zayn",
                  "tagline":  "AI Commercial Ads that make products sell.",
                  "sub":  "I craft cinema-grade AI commercial video ads for brands that want more clicks, stronger trust, and more orders—without expensive studio shoots.",
                  "btn1":  "Watch AI Commercials",
                  "btn2":  "Order an AI Ad",
-                 "ratingNum":  "9.4",
-                 "ratingLabel":  "client rating",
-                 "stats":  [
-                               {
-                                   "to":  "250",
-                                   "suf":  "+",
-                                   "dec":  "0",
-                                   "label":  "Projects completed"
-                               },
-                               {
-                                   "to":  "40",
-                                   "suf":  "+",
-                                   "dec":  "0",
-                                   "label":  "Happy clients"
-                               },
-                               {
-                                   "to":  "4",
-                                   "suf":  "",
-                                   "dec":  "0",
-                                   "label":  "Years of experience"
-                               },
-                               {
-                                   "to":  "9.4",
-                                   "suf":  "",
-                                   "dec":  "1",
-                                   "label":  "Average client rating"
-                               }
-                           ],
                  "svcTitle":  "What I make for your brand",
                  "svcSub":  "AI commercial ads engineered to stop the scroll and turn viewers into buyers.",
                  "cards":  [
@@ -114,26 +86,6 @@
                                   "desc":  "39-cut AI skincare commercial transforming product stills into studio motion."
                               }
                           ],
-                 "testiTitle":  "What clients say",
-                 "testimonials":  [
-                                      {
-                                          "quote":  "Zayn turned our product into AI commercial ads that outperformed everything we had run before. Our cost per purchase dropped within two weeks.",
-                                          "name":  "Sarah Mitchell",
-                                          "role":  "Founder, Lumora Skin"
-                                      },
-                                      {
-                                          "quote":  "Fast, professional and great with feedback. He delivered a full set of AI commercial ads in four days and every one was ready to launch.",
-                                          "name":  "Daniel Kim",
-                                          "role":  "Marketing Lead, Voltrix"
-                                      },
-                                      {
-                                          "quote":  "He understands what makes people buy. The AI commercials looked like a full studio shoot and our engagement doubled right after launch.",
-                                          "name":  "Priya Raman",
-                                          "role":  "Brand Manager, Aurelle Beauty"
-                                      }
-                                  ],
-                 "brandsTitle":  "Brands I have worked with",
-                 "brands":  "Lumora Skin, Voltrix, NorthPeak, Kaizen Fit, Aurelle Beauty, Brewhaus, PulseWear, Zenith Tech",
                  "cta":  {
                              "title":  "Ready to launch your next AI Commercial Ad?",
                              "text":  "Tell me about your product and campaign goals. I will reply within 24 hours with a custom concept and quote.",
@@ -898,7 +850,7 @@
                   "missionTitle":  "My mission",
                   "mission":  "To help brands turn ordinary product photos into cinema-grade AI commercial ads that earn attention, build instant trust, and scale sales.",
                   "journeyTitle":  "My journey so far",
-                  "journeySub":  "From visual design to 250+ commercial ad projects.",
+                  "journeySub":  "From visual design to cinema-grade AI commercial ads.",
                   "journey":  [
                                   {
                                       "year":  "2021",
@@ -912,7 +864,7 @@
                                   },
                                   {
                                       "year":  "",
-                                      "title":  "Crossed 100 completed brand projects",
+                                      "title":  "Expanded into full product ad design",
                                       "text":  "Built speed and a sharp instinct for what makes shoppers stop and buy."
                                   },
                                   {
@@ -922,7 +874,7 @@
                                   },
                                   {
                                       "year":  "",
-                                      "title":  "Reached 250+ projects and 40+ clients",
+                                      "title":  "Focused on AI commercial video ads",
                                       "text":  "Now focused on helping brands scale with cinema-grade AI commercial ads."
                                   }
                               ],

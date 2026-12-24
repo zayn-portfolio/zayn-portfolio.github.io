@@ -37,13 +37,4 @@ if(wGrid&&lb&&media&&x){
  x.onclick=closeW;lb.addEventListener('click',e=>{if(e.target===lb)closeW()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeW()});
 }
-// testimonial slider
-const tr=$('.t-track');
-if(tr){const n=tr.children.length,dots=$('.dots');let i=0,timer;
- for(let k=0;k<n;k++){const d=document.createElement('i');d.onclick=()=>go(k,true);dots.append(d)}
- const go=(k,manual)=>{i=(k+n)%n;tr.style.transform=`translateX(-${i*100}%)`;$$('i',dots).forEach((d,x)=>d.classList.toggle('on',x===i));if(manual)start()};
- const start=()=>{clearInterval(timer);timer=setInterval(()=>go(i+1),5500)};
- $('.prev').onclick=()=>go(i-1,true);$('.next').onclick=()=>go(i+1,true);
- $('.t-slider').addEventListener('mouseenter',()=>clearInterval(timer));$('.t-slider').addEventListener('mouseleave',start);
- go(0);start()}
 });
