@@ -24,11 +24,16 @@ if(wGrid&&lb&&media&&x){
  let back;
  const openW=c=>{
   back=document.activeElement;
-  const v=c.dataset.video,im=c.dataset.img,t=c.dataset.title,l=c.dataset.label,d=c.dataset.desc;
-  media.innerHTML=v?`<video src="${v}" poster="${im}" controls autoplay playsinline></video>`:`<img src="${im}" alt="${t}">`;
-  $('#lb-cat').textContent=l||'AI Commercial Ad';
-  $('#lb-title').textContent=t||'';
-  $('#lb-text').textContent=d||'Cinema-grade AI commercial video ad crafted for high-converting brand campaigns.';
+  const imgEl=$('img',c),capEl=$('figcaption',c),smallEl=$('figcaption small',c);
+  const v=c.dataset.video||'';
+  const im=c.dataset.img||(imgEl?imgEl.getAttribute('src')||'':'');
+  const t=c.dataset.title||(imgEl?imgEl.alt||'':'')||(capEl?capEl.childNodes[0]?.textContent?.trim()||'':'');
+  const l=c.dataset.label||(smallEl?smallEl.textContent.trim():'')||'AI Commercial Ad';
+  const d=c.dataset.desc||'Cinema-grade AI commercial video ad crafted for high-converting brand campaigns.';
+  media.innerHTML=v?`<video src="${v}" poster="${im}" controls autoplay playsinline></video>`:(im?`<img src="${im}" alt="${t}">`:'');
+  $('#lb-cat').textContent=l;
+  $('#lb-title').textContent=t;
+  $('#lb-text').textContent=d;
   lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';x.focus();
  };
  const closeW=()=>{lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';setTimeout(()=>media.innerHTML='',400);back&&back.focus()};
