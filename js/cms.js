@@ -56,8 +56,8 @@ services(s){
 },
 contact(c,d){
  T('.p-head h1',c.title);T('.p-head .sec-h p',c.sub);T('.c-intro',c.formIntro);
- const i=d.info,w=waLink(i.whatsapp),ig=i.socials?.instagram;
- $('.c-info').innerHTML=`<h3>${esc(c.emailTitle)}</h3><a class="mail" href="mailto:${esc(i.email)}">${esc(i.email)}</a><p>${esc(c.emailNote)}</p>`+(w?`<h3 class="sp">${esc(c.waTitle)}</h3><a class="wa-line" href="${esc(w)}" target="_blank" rel="noopener">${esc(i.whatsapp)}</a>`:'')+(ig?`<h3 class="sp">Instagram</h3><a class="wa-line" href="${esc(ig)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><span>@zayn.adrop</span></a>`:'');
+ const i=d.info,w=waLink(i.whatsapp);
+ $('.c-info').innerHTML=`<h3>${esc(c.emailTitle)}</h3><a class="mail" href="mailto:${esc(i.email)}">${esc(i.email)}</a><p>${esc(c.emailNote)}</p>`+(w?`<h3 class="sp">${esc(c.waTitle)}</h3><a class="wa-line" href="${esc(w)}" target="_blank" rel="noopener">${esc(i.whatsapp)}</a>`:'');
  const sel=$('#f-type');sel.innerHTML='<option value="" disabled selected>Select a project type</option>'+d.services.items.map(x=>`<option>${esc(x.title)}</option>`).join('')+'<option>Something else</option>';
  const er=$('#err');if(er)er.textContent='Something went wrong and your message was not sent. Please email me directly at '+i.email+'.';
 }};
